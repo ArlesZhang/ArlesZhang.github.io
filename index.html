@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Snake - Easy Game</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Snake</h1>
+
+    <section class="hud">
+      <div class="scores">
+        <div class="score">
+          <span>Score</span>
+          <strong id="score">0</strong>
+        </div>
+        <div class="score">
+          <span>High</span>
+          <strong id="highScore">0</strong>
+        </div>
+      </div>
+      <div class="controls-top">
+        <label class="difficulty">
+          <span>Speed</span>
+          <select id="difficulty" aria-label="Difficulty">
+            <option value="slow">Slow</option>
+            <option value="normal" selected>Normal</option>
+            <option value="fast">Fast</option>
+          </select>
+        </label>
+        <div class="actions">
+          <button id="toggleBtn" class="primary" aria-label="Start or Pause">Start</button>
+          <button id="restartBtn" aria-label="Restart game">Restart</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="board-wrap">
+      <canvas id="gameCanvas" width="400" height="400" aria-label="Snake game board" role="img"></canvas>
+      <div id="overlay" class="overlay hidden" aria-live="polite"></div>
+    </section>
+
+    <section class="dpad" aria-label="On-screen controls">
+      <div></div>
+      <button id="upBtn" aria-label="Up">▲</button>
+      <div></div>
+      <button id="leftBtn" aria-label="Left">◀</button>
+      <div class="center"></div>
+      <button id="rightBtn" aria-label="Right">▶</button>
+      <div></div>
+      <button id="downBtn" aria-label="Down">▼</button>
+      <div></div>
+    </section>
+  </main>
+
+  <script src="./game.js" defer></script>
+</body>
+</html>
